@@ -11,7 +11,6 @@ export default function Schedule() {
       <div className="container-custom">
         <Reveal>
           <div className="text-center max-w-3xl mx-auto mb-12">
-            <span className="section-label justify-center">Plan Your Week</span>
             <h2 className="section-heading mt-5">Weekly schedule.</h2>
             <p className="mt-5 text-white/60 font-body text-lg">
               Choose a day to view classes, trainers, and live availability.

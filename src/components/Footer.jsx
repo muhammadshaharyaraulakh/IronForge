@@ -1,9 +1,13 @@
 import {
-  DumbbellIcon,
   InstagramIcon,
   FacebookIcon,
   YoutubeIcon,
   TiktokIcon,
+  PhoneIcon,
+  MailIcon,
+  PinIcon,
+  ClockIcon,
+  ArrowRight
 } from './icons';
 
 const explore = ['About', 'Classes', 'Trainers', 'Pricing', 'Schedule', 'Blog', 'Careers'];
@@ -23,14 +27,13 @@ export default function Footer() {
         {/* Brand */}
         <div>
           <div className="flex items-center gap-2 text-gold">
-            <DumbbellIcon className="w-7 h-7" />
             <span className="font-display text-3xl tracking-[0.08em]">IRONFORGE</span>
           </div>
           <p className="mt-3 text-xs uppercase tracking-[0.3em] text-gold/70 font-body">
             Forge your legacy. One rep at a time.
           </p>
           <p className="mt-5 text-white/55 text-sm leading-relaxed font-body max-w-xs">
-            Islamabad’s premier elite training facility — built for those who
+            Islamabad’s premier elite training facility, built for those who
             refuse to settle.
           </p>
           <div className="mt-6 flex items-center gap-3">
@@ -57,25 +60,47 @@ export default function Footer() {
         {/* Contact */}
         <div>
           <h4 className="text-xs uppercase tracking-[0.35em] text-gold font-body mb-5">
-            Contact
+            Contact Info
           </h4>
-          <ul className="space-y-3 text-sm text-white/65 font-body">
-            <li>F-7 Markaz, Islamabad, Pakistan</li>
-            <li>+92 (51) 111-IRON-GYM</li>
-            <li>train@ironforge.pk</li>
-            <li>
-              <a
-                href="#"
-                onClick={(e) => e.preventDefault()}
-                className="text-gold hover:text-gold-light"
-              >
-                WhatsApp: +92 300 IRON GYM
+          <div className="space-y-3.5 text-sm font-body">
+            <div className="font-display text-white text-lg tracking-wider">IRONFORGE GYM</div>
+            
+            <div className="flex items-start gap-2.5 text-white/75">
+              <PinIcon className="w-4 h-4 text-gold shrink-0 mt-0.5" />
+              <span>College Road, F 7 Markaz, Islamabad</span>
+            </div>
+
+            <div className="flex items-center gap-2.5 text-white/75">
+              <PhoneIcon className="w-4 h-4 text-gold shrink-0" />
+              <a href="tel:+92511114766" className="hover:text-gold transition-colors font-medium">
+                +92 51 111 4766
               </a>
-            </li>
-          </ul>
-          <div className="mt-5 inline-flex items-center gap-2 px-3 py-1.5 border border-gold/40 text-[10px] uppercase tracking-[0.25em] text-gold font-body">
-            <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-            Open 24/7 for members
+            </div>
+
+            <div className="flex items-center gap-2.5 text-white/75">
+              <MailIcon className="w-4 h-4 text-gold shrink-0" />
+              <a href="mailto:train@ironforge.pk" className="hover:text-gold transition-colors">
+                train@ironforge.pk
+              </a>
+            </div>
+
+            <div className="pt-2">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=F-7+Markaz+Islamabad+Pakistan"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-gold text-black rounded-sm font-bold uppercase tracking-[0.12em] text-xs hover:opacity-95 transition-opacity"
+              >
+                <span>Get Directions</span>
+                <ArrowRight className="w-3 h-3" />
+              </a>
+            </div>
+
+            <div className="flex items-center gap-2 text-xs text-gold font-body pt-2 border-t border-gold/15">
+              <ClockIcon className="w-3.5 h-3.5 text-gold shrink-0" />
+              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+              <span>24/7 Member Access Available</span>
+            </div>
           </div>
         </div>
       </div>
@@ -83,9 +108,7 @@ export default function Footer() {
       <div className="border-t border-gold/15">
         <div className="container-custom py-6 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-white/45 font-body">
           <span>© 2025 IronForge Gym. All rights reserved.</span>
-          <span>
-            Made with <span className="text-gold">💪</span> in Islamabad
-          </span>
+          <span>Made in Islamabad</span>
           <div className="flex items-center gap-5">
             <a href="#" onClick={(e) => e.preventDefault()} className="hover:text-gold">
               Privacy Policy

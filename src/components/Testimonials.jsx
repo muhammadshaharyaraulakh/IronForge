@@ -27,7 +27,6 @@ export default function Testimonials() {
       <div className="container-custom relative">
         <Reveal>
           <div className="text-center max-w-3xl mx-auto mb-12">
-            <span className="section-label justify-center">Voices of IronForge</span>
             <h2 className="section-heading mt-5">
               What our{' '}
               <span className="gold-gradient-text">members say.</span>
@@ -68,7 +67,7 @@ export default function Testimonials() {
                   <img
                     src={t.avatar}
                     alt={t.name}
-                    loading="lazy"
+                    loading="lazy" decoding="async"
                     className="w-14 h-14 rounded-full object-cover border-2 border-gold/60"
                   />
                   <div className="text-left">

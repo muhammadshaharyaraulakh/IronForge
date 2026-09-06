@@ -1,6 +1,6 @@
 import Reveal from './Reveal';
 
-const bg = 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1920&q=85';
+const bg = '/images/cta-bg.webp';
 
 export default function CTA() {
   return (
@@ -9,7 +9,7 @@ export default function CTA() {
         <img
           src={bg}
           alt="IronForge gym"
-          loading="lazy"
+          loading="lazy" decoding="async"
           className="w-full h-full object-cover"
         />
         <div

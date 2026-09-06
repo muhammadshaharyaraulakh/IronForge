@@ -8,7 +8,6 @@ export default function Trainers() {
       <div className="container-custom">
         <Reveal>
           <div className="mb-14 max-w-3xl">
-            <span className="section-label">Meet The Coaches</span>
             <h2 className="section-heading mt-5 heading-accent">
               The experts behind
               <br />
@@ -25,7 +24,7 @@ export default function Trainers() {
                   <img
                     src={t.image}
                     alt={t.name}
-                    loading="lazy"
+                    loading="lazy" decoding="async"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />

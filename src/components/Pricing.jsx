@@ -17,7 +17,6 @@ export default function Pricing() {
       <div className="container-custom">
         <Reveal>
           <div className="text-center max-w-3xl mx-auto mb-12">
-            <span className="section-label justify-center">Invest in Yourself</span>
             <h2 className="section-heading mt-5">
               Choose your{' '}
               <span className="gold-gradient-text">commitment.</span>

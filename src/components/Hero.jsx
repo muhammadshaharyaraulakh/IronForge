@@ -1,12 +1,10 @@
 import { useEffect, useState } from 'react';
 import { PlayIcon, ChevronDown } from './icons';
 
-const HERO_IMAGE =
-  'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1920&q=85';
+const HERO_IMAGE = '/images/hero.webp';
 
 // Fallback in case the primary image fails (rare, but keeps hero looking premium)
-const FALLBACK_IMAGE =
-  'https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=1920&q=85';
+const FALLBACK_IMAGE = '/images/hero-fallback.webp';
 
 export default function Hero() {
   const [mounted, setMounted] = useState(false);
@@ -57,17 +55,7 @@ export default function Hero() {
 
       <div className="container-custom relative z-10 pt-32 pb-20 w-full">
         <div className="max-w-3xl">
-          {/* Small label */}
-          <div
-            className={`flex items-center gap-4 mb-8 transition-all duration-700 ${
-              mounted ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'
-            }`}
-          >
-            <span className="block w-12 h-px bg-gold" />
-            <span className="text-gold uppercase tracking-[0.35em] text-xs font-body">
-              Premium Fitness Experience
-            </span>
-          </div>
+          {/* (label removed per design) */}
 
           {/* Headlines */}
           <h1 className="font-display leading-[0.92] tracking-[0.04em] text-white">
@@ -104,8 +92,8 @@ export default function Hero() {
             }`}
             style={{ transitionDelay: '800ms' }}
           >
-            Join Islamabad’s most elite training facility. State-of-the-art
-            equipment, world-class coaches, and a community built to push you
+            Join Islamabad’s most elite training facility. State of the art
+            equipment, world class coaches, and a community built to push you
             beyond limits.
           </p>
 
@@ -123,7 +111,7 @@ export default function Hero() {
               <span className="w-7 h-7 rounded-full border border-gold flex items-center justify-center transition-colors duration-300 group-hover:border-black">
                 <PlayIcon className="w-3 h-3" />
               </span>
-              Watch Our Story
+              Our Story
             </a>
           </div>
 

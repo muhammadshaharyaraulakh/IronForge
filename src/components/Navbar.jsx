@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { DumbbellIcon, MenuIcon, CloseIcon } from './icons';
+import { MenuIcon, CloseIcon } from './icons';
 
 const links = [
   { label: 'Home', href: '#home' },
@@ -39,7 +39,6 @@ export default function Navbar() {
       >
         <div className="container-custom flex items-center justify-between">
           <a href="#home" className="flex items-center gap-2 text-gold">
-            <DumbbellIcon className="w-7 h-7" />
             <span className="font-display text-[28px] tracking-[0.08em] leading-none">
               IRONFORGE
             </span>
@@ -85,9 +84,7 @@ export default function Navbar() {
         }`}
       >
         <div className="flex items-center justify-between px-6 py-5 border-b border-gold/15">
-          <span className="font-display text-gold text-2xl tracking-wider flex items-center gap-2">
-            <DumbbellIcon className="w-[60px] h-[60px]" /> IRONFORGE
-          </span>
+          <span className="font-display text-gold text-2xl tracking-wider">IRONFORGE</span>
           <button
             aria-label="Close menu"
             onClick={() => setOpen(false)}

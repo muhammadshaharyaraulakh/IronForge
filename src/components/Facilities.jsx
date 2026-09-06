@@ -1,7 +1,7 @@
 import Reveal from './Reveal';
 
 const facilityImg =
-  'https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=1200&q=85';
+  '/images/facilities.webp';
 
 const facilities = [
   {
@@ -12,12 +12,12 @@ const facilities = [
   {
     num: '02',
     title: 'CARDIO DECK',
-    desc: '60+ machines including Assault bikes, ski ergs, Concept2 rowers, and incline treadmills — all with personal screens.',
+    desc: '60+ machines including Assault bikes, ski ergs, Concept2 rowers, and incline treadmills, all with personal screens.',
   },
   {
     num: '03',
     title: 'FUNCTIONAL TRAINING ZONE',
-    desc: 'Turf lanes, sleds, battle ropes, kettlebells, TRX, pull-up rigs, and plyo boxes for sport-specific conditioning.',
+    desc: 'Turf lanes, sleds, battle ropes, kettlebells, TRX, pull up rigs, and plyo boxes for sport specific conditioning.',
   },
   {
     num: '04',
@@ -27,7 +27,7 @@ const facilities = [
   {
     num: '05',
     title: 'NUTRITION BAR',
-    desc: 'In-house protein shakes, meal prep boxes, supplements, and healthy snacks from our registered sports nutritionist.',
+    desc: 'In house protein shakes, meal prep boxes, supplements, and healthy snacks from our registered sports nutritionist.',
   },
   {
     num: '06',
@@ -45,9 +45,8 @@ export default function Facilities() {
       <div className="container-custom">
         <Reveal>
           <div className="mb-16">
-            <span className="section-label">The IronForge Experience</span>
             <h2 className="section-heading mt-5 heading-accent">
-              World-class equipment.
+              World class equipment.
               <br />
               <span className="gold-gradient-text">Every detail dialed.</span>
             </h2>
@@ -60,7 +59,7 @@ export default function Facilities() {
               <img
                 src={facilityImg}
                 alt="IronForge facility"
-                loading="lazy"
+                loading="lazy" decoding="async"
                 className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
               />
               <div className="absolute inset-0 bg-black/35" />

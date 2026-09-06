@@ -23,7 +23,6 @@ export default function Classes() {
         <Reveal>
           <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-14">
             <div>
-              <span className="section-label">Train Like Never Before</span>
               <h2 className="section-heading mt-5 heading-accent">Our Classes</h2>
               <p className="mt-4 text-white/60 text-lg font-body max-w-lg">
                 Built for every goal. Designed for every level.
@@ -65,7 +64,7 @@ export default function Classes() {
                 <img
                   src={c.image}
                   alt={c.name}
-                  loading="lazy"
+                  loading="lazy" decoding="async"
                   className="absolute inset-0 w-full h-full object-cover transition-all duration-700 group-hover:scale-110 brightness-[0.65] group-hover:brightness-90"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/60 to-black/30" />

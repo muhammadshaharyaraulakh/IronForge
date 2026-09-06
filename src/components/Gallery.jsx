@@ -3,55 +3,55 @@ import { ArrowRight } from './icons';
 
 const items = [
   {
-    img: 'https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=800&q=85',
+    img: '/images/gallery-1.webp',
     name: 'AHMED T.',
     duration: '14 months',
     goal: '+40kg total',
   },
   {
-    img: 'https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?w=800&q=85',
+    img: '/images/gallery-2.webp',
     name: 'FATIMA M.',
     duration: '11 months',
-    goal: '−18kg fat loss',
+    goal: '18kg Fat Loss',
   },
   {
-    img: 'https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800&q=85',
+    img: '/images/gallery-3.webp',
     name: 'KAMRAN H.',
     duration: '8 months',
     goal: 'Body recomp',
   },
   {
-    img: 'https://images.unsplash.com/photo-1549060279-7e168fcee0c2?w=800&q=85',
+    img: '/images/gallery-4.webp',
     name: 'BILAL S.',
     duration: '6 months',
     goal: 'Olympic Lift PRs',
   },
   {
-    img: 'https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=800&q=85',
+    img: '/images/gallery-5.webp',
     name: 'NADIA A.',
     duration: '12 months',
     goal: 'Endurance gain',
   },
   {
-    img: 'https://images.unsplash.com/photo-1544033527-b192daee1f5b?w=800&q=85',
+    img: '/images/gallery-6.webp',
     name: 'OMAR R.',
     duration: '9 months',
     goal: 'Combat ready',
   },
   {
-    img: 'https://images.unsplash.com/photo-1517963879433-6ad2b056d712?w=800&q=85',
+    img: '/images/gallery-7.webp',
     name: 'AYESHA J.',
     duration: '5 months',
-    goal: 'First pull-up',
+    goal: 'First pull up',
   },
   {
-    img: 'https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=800&q=85',
+    img: '/images/gallery-8.webp',
     name: 'HAMZA K.',
     duration: '15 months',
-    goal: '−24kg lean',
+    goal: '24kg Lean',
   },
   {
-    img: 'https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=800&q=85',
+    img: '/images/gallery-9.webp',
     name: 'TARIQ A.',
     duration: '7 months',
     goal: 'Powerlifting meet',
@@ -64,7 +64,6 @@ export default function Gallery() {
       <div className="container-custom">
         <Reveal>
           <div className="text-center max-w-3xl mx-auto mb-14">
-            <span className="section-label justify-center">Transformations</span>
             <h2 className="section-heading mt-5">
               Real members.{' '}
               <span className="gold-gradient-text">Real results.</span>
@@ -82,7 +81,7 @@ export default function Gallery() {
                 <img
                   src={item.img}
                   alt={`${item.name} transformation`}
-                  loading="lazy"
+                  loading="lazy" decoding="async"
                   className="w-full h-auto object-cover block transition-transform duration-700 group-hover:scale-105 brightness-90"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-transparent opacity-60 group-hover:opacity-100 transition-opacity duration-500" />
@@ -94,7 +93,7 @@ export default function Gallery() {
                   <div className="mt-1 flex items-center gap-3 text-xs text-white/65 font-body">
                     <span>{item.duration}</span>
                     <span className="w-1 h-1 rounded-full bg-gold" />
-                    <span className="text-gold">{item.goal} ✓</span>
+                    <span className="text-gold">{item.goal}</span>
                   </div>
                 </figcaption>
 

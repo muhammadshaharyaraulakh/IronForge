@@ -9,7 +9,7 @@ export const pricingPlans = [
       annual: 3500,
     },
     features: [
-      { text: 'Gym Floor Access (6am – 10pm)', included: true },
+      { text: 'Gym Floor Access (6:00 AM to 10:00 PM)', included: true },
       { text: 'Locker Room & Showers', included: true },
       { text: '2 Group Classes / month', included: true },
       { text: 'Fitness Assessment', included: true },
